@@ -1,0 +1,19 @@
+{
+  "best_model": "XGBoost",
+  "selection_rule": "highest validation PR-AUC",
+  "fast_mode": true,
+  "train_legit_frac": 0.3,
+  "gpu": true,
+  "best_f1_threshold_val": 0.3849329352378845,
+  "budget_1pct_threshold_val": 0.9118024706840515,
+  "xgb_tuned_params": {
+    "subsample": 0.8,
+    "scale_pos_weight": 1,
+    "reg_lambda": 20,
+    "n_estimators": 400,
+    "min_child_weight": 10,
+    "max_depth": 10,
+    "learning_rate": 0.1,
+    "colsample_bytree": 0.5
+  }
+}

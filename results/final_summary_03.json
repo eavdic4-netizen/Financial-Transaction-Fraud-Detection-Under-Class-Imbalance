@@ -1,0 +1,157 @@
+{
+  "final_model": "XGBoost",
+  "calibration": "sigmoid",
+  "pr_auc": {
+    "val": 0.5961,
+    "test": 0.5384
+  },
+  "pr_auc_baseline": {
+    "val": 0.3629,
+    "test": 0.151
+  },
+  "test_policies": {
+    "No model": {
+      "alerts": 0,
+      "alert share": 0.0,
+      "TP": 0,
+      "FP": 0,
+      "FN": 3114,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1": 0.0,
+      "fraud USD caught": 0.0,
+      "cost (sim.)": 477355.9338,
+      "saving vs. no model (sim.)": 0.0
+    },
+    "Default 0.5": {
+      "alerts": 2177,
+      "alert share": 0.0244,
+      "TP": 1370,
+      "FP": 807,
+      "FN": 1744,
+      "precision": 0.6293,
+      "recall": 0.4399,
+      "F1": 0.5179,
+      "fraud USD caught": 0.3429,
+      "cost (sim.)": 335447.6707,
+      "saving vs. no model (sim.)": 141908.2631
+    },
+    "Max F1": {
+      "alerts": 2854,
+      "alert share": 0.032,
+      "TP": 1532,
+      "FP": 1322,
+      "FN": 1582,
+      "precision": 0.5368,
+      "recall": 0.492,
+      "F1": 0.5134,
+      "fraud USD caught": 0.4099,
+      "cost (sim.)": 310221.1826,
+      "saving vs. no model (sim.)": 167134.7511
+    },
+    "Precision \u2265 90%": {
+      "alerts": 866,
+      "alert share": 0.0097,
+      "TP": 775,
+      "FP": 91,
+      "FN": 2339,
+      "precision": 0.8949,
+      "recall": 0.2489,
+      "F1": 0.3894,
+      "fraud USD caught": 0.1422,
+      "cost (sim.)": 418119.1527,
+      "saving vs. no model (sim.)": 59236.7811
+    },
+    "Budget 0.5%": {
+      "alerts": 486,
+      "alert share": 0.0054,
+      "TP": 456,
+      "FP": 30,
+      "FN": 2658,
+      "precision": 0.9383,
+      "recall": 0.1464,
+      "F1": 0.2533,
+      "fraud USD caught": 0.0796,
+      "cost (sim.)": 444200.4687,
+      "saving vs. no model (sim.)": 33155.465
+    },
+    "Budget 1.0%": {
+      "alerts": 984,
+      "alert share": 0.011,
+      "TP": 865,
+      "FP": 119,
+      "FN": 2249,
+      "precision": 0.8791,
+      "recall": 0.2778,
+      "F1": 0.4222,
+      "fraud USD caught": 0.1611,
+      "cost (sim.)": 410297.4167,
+      "saving vs. no model (sim.)": 67058.5171
+    },
+    "Budget 2.0%": {
+      "alerts": 1892,
+      "alert share": 0.0212,
+      "TP": 1293,
+      "FP": 599,
+      "FN": 1821,
+      "precision": 0.6834,
+      "recall": 0.4152,
+      "F1": 0.5166,
+      "fraud USD caught": 0.3113,
+      "cost (sim.)": 347654.5127,
+      "saving vs. no model (sim.)": 129701.4211
+    },
+    "Budget 5.0%": {
+      "alerts": 5205,
+      "alert share": 0.0583,
+      "TP": 1898,
+      "FP": 3307,
+      "FN": 1216,
+      "precision": 0.3646,
+      "recall": 0.6095,
+      "F1": 0.4563,
+      "fraud USD caught": 0.578,
+      "cost (sim.)": 253474.6746,
+      "saving vs. no model (sim.)": 223881.2592
+    },
+    "Min cost": {
+      "alerts": 9134,
+      "alert share": 0.1023,
+      "TP": 2233,
+      "FP": 6901,
+      "FN": 881,
+      "precision": 0.2445,
+      "recall": 0.7171,
+      "F1": 0.3646,
+      "fraud USD caught": 0.7141,
+      "cost (sim.)": 227829.0856,
+      "saving vs. no model (sim.)": 249526.8482
+    },
+    "Expected cost": {
+      "alerts": 8180,
+      "alert share": 0.0916,
+      "TP": 1819,
+      "FP": 6361,
+      "FN": 1295,
+      "precision": 0.2224,
+      "recall": 0.5841,
+      "F1": 0.3221,
+      "fraud USD caught": 0.8029,
+      "cost (sim.)": 175873.1307,
+      "saving vs. no model (sim.)": 301482.803
+    },
+    "Daily top 1%": {
+      "alerts": 894,
+      "alert share": 0.01,
+      "TP": 753,
+      "FP": 141,
+      "FN": 2361,
+      "precision": 0.8423,
+      "recall": 0.2418,
+      "F1": 0.3757,
+      "fraud USD caught": 0.1383,
+      "cost (sim.)": 420257.2417,
+      "saving vs. no model (sim.)": 57098.692
+    }
+  }
+}

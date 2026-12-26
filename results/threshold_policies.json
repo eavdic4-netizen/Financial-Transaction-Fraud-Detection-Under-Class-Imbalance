@@ -1,0 +1,29 @@
+{
+  "final_model": "XGBoost",
+  "calibration": "sigmoid",
+  "beta": 0.3,
+  "cost_fp_simulated": 10.0,
+  "operating_policy": "Budget 1.0%",
+  "thresholds": {
+    "Default 0.5": 0.5,
+    "Max F1": 0.3849329352378845,
+    "Precision \u2265 90%": 0.9397435784339905,
+    "Budget 0.5%": 0.9848129153251648,
+    "Budget 1.0%": 0.9118024706840515,
+    "Budget 2.0%": 0.5724602341651917,
+    "Budget 5.0%": 0.20548637211322784,
+    "Min cost": 0.11110588163137436
+  },
+  "baseline_thresholds": {
+    "Default 0.5": 0.5,
+    "Max F1": 0.40646395087242126,
+    "Precision \u2265 90%": 0.9647518396377563,
+    "Budget 0.5%": 0.9084444046020508,
+    "Budget 1.0%": 0.7107536196708679,
+    "Budget 2.0%": 0.5183506011962891,
+    "Budget 5.0%": 0.3079260289669037,
+    "Min cost": 0.17028774321079254
+  },
+  "expected_cost_rule": "alert if p(fraud) * TransactionAmt > cost_fp",
+  "chosen_on": "validation"
+}
