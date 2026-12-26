@@ -338,6 +338,11 @@ Main sources (all 16 are listed in the report):
 </details>
 
 ## Team
+| Name | GitHub |
+|---|---|
+| Ena Avdić | [@eavdic4-netizen](https://github.com/eavdic4-netizen) |
+| Lamija Turčalo | [@lturcalo1](https://github.com/lturcalo1) |
+| Ajna Vegara | [@avegara1-spec](https://github.com/avegara1-spec) |
 
 
 
