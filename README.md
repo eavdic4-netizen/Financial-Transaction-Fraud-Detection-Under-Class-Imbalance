@@ -26,7 +26,7 @@
 ## Table of contents
 
 - [Overview](#overview)
-- [Key ideas in plain English](#key-ideas-in-plain-english)
+- [Key ideas](#key-ideas)
 - [Data](#data)
 - [Method](#method)
 - [Main results](#main-results)
