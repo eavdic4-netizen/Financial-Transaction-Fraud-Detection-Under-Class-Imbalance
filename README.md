@@ -328,7 +328,7 @@ Main sources (all 16 are listed in the report):
 ```bibtex
 @misc{fraud_threshold_mlst2026,
   title  = {Financial Transaction Fraud Detection Under Class Imbalance},
-  author = {<Name 1> and <Name 2> and <Name 3> and <Name 4>},
+  author = {Ena Avdić and Lamija Turčalo and Ajna Vegara},
   year   = {2026},
   note   = {MLST course project, Academic Year 2026/2027},
   url    = {https://github.com/eavdic4-netizen/Financial-Transaction-Fraud-Detection-Under-Class-Imbalance}
