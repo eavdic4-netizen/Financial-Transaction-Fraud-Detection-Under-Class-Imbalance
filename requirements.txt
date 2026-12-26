@@ -1,0 +1,11 @@
+numpy
+pandas==2.2.3
+pyarrow
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+catboost==1.2.10
+shap
+joblib
+matplotlib
+kaggle
