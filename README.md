@@ -204,7 +204,7 @@ The optimal operating point depends far more on the business assumption than on 
 
 </details>
 
-Full tables, figures and discussion: **[project report](reports/MLST_Project07_Fraud_Detection_Report.pdf)**.
+Full tables, figures and discussion: **[project report](reports/MLST_Project_Report.pdf)**.
 
 ## Transaction-risk console
 
