@@ -221,7 +221,7 @@ Notebook 04 builds a single, offline HTML page where you can:
 
 ![Transaction-risk console](docs/risk_console.png)
 
-**[Watch the demo video](#)** <!-- TODO: replace # with video link -->
+**[Watch the demo video](https://youtu.be/beDYiVHvX3E)** 
 
 </div>
 
