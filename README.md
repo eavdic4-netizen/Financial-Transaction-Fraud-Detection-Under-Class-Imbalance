@@ -320,22 +320,6 @@ Main sources (all 16 are listed in the report):
 9. Hayat & Magnier (2025). *Data Leakage and Deceptive Performance in Credit Card Fraud Detection.* arXiv:2506.02703.
 10. Lundberg & Lee (2017). *A Unified Approach to Interpreting Model Predictions.* NeurIPS.
 
-<details>
-<summary><b>How to cite this project</b></summary>
-
-<br>
-
-```bibtex
-@misc{fraud_threshold_mlst2026,
-  title  = {Financial Transaction Fraud Detection Under Class Imbalance},
-  author = {Ena Avdić and Lamija Turčalo and Ajna Vegara},
-  year   = {2026},
-  note   = {MLST course project, Academic Year 2026/2027},
-  url    = {https://github.com/eavdic4-netizen/Financial-Transaction-Fraud-Detection-Under-Class-Imbalance}
-}
-```
-
-</details>
 
 ## Team
 | Name | GitHub |
