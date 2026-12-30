@@ -179,7 +179,7 @@ Same XGBoost model, different thresholds, on the **untouched test period**:
 
 ### What we learned
 
-- **No universal threshold exists.** It follows from review capacity or from error costs, and 0.5 has no business meaning.
+- **No universal threshold exists.** It follows from review capacity or from error costs, and 0.5 has no business meaning. 
 - **Trees beat the linear baseline**, and they stayed stable on new data. The linear model extrapolated badly on unusual values.
 - **Resampling, class weights and tuning did not improve ranking.** They mostly shift the score, which a good threshold can handle.
 - **Threshold choice mattered at least as much as model choice.** Moving from the 1% budget to the cost-optimal threshold added USD 182,468 in simulated savings.
