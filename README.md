@@ -14,7 +14,7 @@
 
 **Machine Learning: Supervised Techniques (MLST) | Project 07 | Academic Year 2026/2027**
 
-[Overview](#overview) | [Results](#main-results) | [Console](#transaction-risk-console) | [Quick start](#quick-start) | [Structure](#repository-structure) | [Report](reports/MLST_Project_Report.pdf)
+[Overview](#overview) | [Results](#main-results) | [Console](#transaction-risk-console) | [Quick start](#quick-start) | [Structure](#repository-structure) | [Report](reports/MLST_Project_Report.pdf) 
 
 </div>
 
